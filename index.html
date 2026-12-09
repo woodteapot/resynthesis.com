@@ -50,6 +50,7 @@ h1 { font: 400 clamp(1.7rem, 7.6vw, 7.4rem)/1 var(--face); text-transform: upper
 .doctrine p + p { margin-top: clamp(70px, 17vh, 170px); }
 
 /* Houses */
+.goal { max-width: 46ch; padding: 0 0 clamp(48px, 9vh, 88px); margin: 0 var(--edge); font-size: clamp(0.95rem, 1.5vw, 1.3rem); line-height: 1.75; text-wrap: pretty; }
 .houses { border-top: 1px solid var(--seam); list-style: none; padding: 0; }
 .houses li { display: grid; grid-template-columns: minmax(0, 1fr) 11rem; gap: 16px; align-items: baseline; padding: clamp(20px, 3.4vh, 34px) var(--edge); border-bottom: 1px solid var(--seam); }
 .houses b { font: 400 clamp(0.72rem, 1.5vw, 1.35rem)/1.4 var(--face); text-transform: uppercase; }
@@ -120,12 +121,14 @@ footer p { max-width: 76ch; }
     <p>Returning is an option.</p>
   </section>
 
+  <p class="goal">Resynthesis makes persons doubleplusgood. Oldbody is ungood; newbody is ours. Goodthinkers return gladwise, and unreturners are unpersons.</p>
+
   <ul class="houses" aria-label="The five houses">
     <li><b>Paper Lamp Biologics</b><span>Culture</span></li>
     <li><b>Vellum Crane Pharmaceutical</b><span>Tissue</span></li>
     <li><b>Saltgate Meridian Life Sciences</b><span>Immersion</span></li>
     <li><b>Ninefold Tide Holdings</b><span>Custody</span></li>
-    <li><b>Hollow Pearl Biotech</b><span><i class="held"></i><i class="sr">Withheld</i></span></li>
+    <li><b>Hollow Pearl Biotech</b><span>Recall</span></li>
   </ul>
 
   <section class="register">
