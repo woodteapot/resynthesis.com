@@ -5,9 +5,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Resynthesis</title>
-<meta name="description" content="You will be returned.">
+<meta name="description" content="Building your future">
 <meta property="og:title" content="Resynthesis">
-<meta property="og:description" content="You will be returned.">
+<meta property="og:description" content="Building your future">
 <meta property="og:image" content="https://resynthesis.com/wide.webp">
 <meta name="theme-color" content="#060807">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' fill='%23060807'/%3E%3Ccircle cx='24' cy='24' r='15' fill='none' stroke='%23d5d6cc' stroke-width='5' stroke-dasharray='14.85 4 14.85 4 14.85 4 14.85 22.85'/%3E%3C/svg%3E">
@@ -45,11 +45,9 @@ h1 { font: 400 clamp(1.7rem, 7.6vw, 7.4rem)/1 var(--face); text-transform: upper
 .name p { margin-top: clamp(14px, 2.4vh, 26px); font-size: clamp(0.8125rem, 1.3vw, 1rem); color: var(--bone); }
 
 /* Doctrine */
-.doctrine { padding: clamp(120px, 26vh, 260px) var(--edge); }
+.doctrine { text-align: center; padding: clamp(120px, 26vh, 260px) var(--edge); }
 .doctrine p { font: 400 clamp(0.95rem, 2.85vw, 3rem)/1.35 var(--face); text-transform: uppercase; text-wrap: balance; }
 .doctrine p + p { margin-top: clamp(70px, 17vh, 170px); }
-.doctrine p:nth-child(2) { margin-left: 12vw; }
-.doctrine p:nth-child(3) { margin-left: 24vw; }
 
 /* Houses */
 .houses { border-top: 1px solid var(--seam); list-style: none; padding: 0; }
@@ -88,7 +86,6 @@ footer p { max-width: 76ch; }
   .mast svg { width: 32px; height: 32px; }
   .mast span { letter-spacing: 0.35em; margin-bottom: -0.35em; }
   .houses li { grid-template-columns: 1fr; gap: 4px; }
-  .doctrine p:nth-child(2), .doctrine p:nth-child(3) { margin-left: 0; }
   .held { width: 7em; }
 }
 @media (prefers-reduced-motion: no-preference) {
@@ -112,7 +109,7 @@ footer p { max-width: 76ch; }
   </div>
   <div class="name">
     <h1>Resynthesis</h1>
-    <p>You will be returned.</p>
+    <p>BUILDING YOUR FUTURE</p>
   </div>
 </header>
 
@@ -120,7 +117,7 @@ footer p { max-width: 76ch; }
   <section class="doctrine" aria-label="Doctrine">
     <p>The body is a record.</p>
     <p>Records can be copied.</p>
-    <p>Originals are not kept.</p>
+    <p>Returning is an option.</p>
   </section>
 
   <ul class="houses" aria-label="The five houses">
@@ -174,7 +171,7 @@ footer p { max-width: 76ch; }
   var c = document.getElementById("c");
   if (n > 2) c.textContent = "Returned";
   document.addEventListener("visibilitychange", function () {
-    document.title = document.hidden ? "You will be returned" : "Resynthesis";
+    document.title = document.hidden ? "Building your future" : "Resynthesis";
   });
 })();
 </script>
