@@ -59,8 +59,7 @@ h1 { font: 400 clamp(1.7rem, 7.6vw, 7.4rem)/1 var(--face); text-transform: upper
 .end { background: linear-gradient(var(--void), rgba(6, 8, 7, 0.45) 45%, var(--void)), url(wide.webp) 0 30% / max(230%, 2400px) auto; min-height: 92vh; display: grid; align-content: center; padding: 0 var(--edge); }
 .end p { font: 400 clamp(0.8rem, 1.85vw, 2.6rem)/1.6 var(--face); text-transform: uppercase; text-align: center; white-space: nowrap; }
 
-footer { border-top: 1px solid var(--seam); padding: 26px var(--edge) 34px; color: var(--ash); font-size: 0.75rem; }
-footer p { max-width: 76ch; }
+footer { border-top: 1px solid var(--seam); padding: clamp(36px, 6vh, 60px) var(--edge); text-align: center; text-wrap: balance; }
 
 @media (max-width: 640px) {
   .mast { inset: auto 0 0; align-items: flex-end; padding-bottom: calc(clamp(32px, 6vh, 64px) + 104px); }
@@ -119,7 +118,7 @@ footer p { max-width: 76ch; }
 </main>
 
 <footer>
-  <p>Resynthesis is a work of fiction. The companies and the facility are invented. This page does not know who or where you are.</p>
+  <p>DELVE DEEPER -- CONTACT US TODAY FOR CONSULTATION</p>
 </footer>
 
 <script>
